@@ -1,0 +1,100 @@
+/* Estilos generales */
+body {
+    margin: 0; /* eliminar el margen */
+    font-family: Arial, Helvetica, sans-serif; /* cambiar la fuente */
+    background-color: #bbebbe; /* cambiar el color de fondo */
+    color: #1a1717; /* cambiar el color del texto */
+}
+
+/* Encabezado */
+.encabezado {
+    background-color: #e9f3e7; /* cambiar el color de fondo */
+    color: rgb(19, 20, 19); /* cambiar el color del texto */
+    text-align: center;  /* alinear el texto en el centro */
+    padding: 20px; 
+}
+
+.encabezado h1 { /*aplicamos estilo directamente de la etiqueta(titulo pagina*/
+    margin: 0;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+/* Contenido principal(grid de 3 columnas) */
+.contenido {
+    display: grid;  /* cambiar el diseño de la caja */
+    grid-template-columns: 200px 1fr 200px;  /* cambiar el diseño de la caja */
+    gap: 20px;  /*espacio entre columnas */
+    padding: 20px;
+}
+
+.menu {
+    background-color: #3da760;
+    text-align: center;
+    font-size: 22px;
+    padding: 20px;
+    border-radius: 8px;  /* bordes redondeados */
+    color: rgb(15, 15 15);
+    font-weight: bold;
+}
+
+.principal {
+    background-color: #3da760;/*color fondo*/
+    text-align: center;
+    padding: 20px;
+    font-size: 18px;
+    line-height: 1.6; /*espacio entre lineas*/
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgb(15, 15, 15); /*sombra*/
+}
+
+.barra-lateral {
+    background-color: #3da760;/*color fondo*/
+    text-align: center;
+    font-size: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    color: rgb(22, 21, 21);
+    font-weight: bold;
+}
+
+/* Sección de cajas */
+.cajas {
+    display: flex; 
+    justify-content: space-evenly; /* distribuye con el mismo espacio*/
+    align-items:  center;
+    padding: 30px;
+}
+
+.caja {
+    width:  200px;       /* cambiar el diseño de la caja */
+    height:  200px;  /* cambiar el alineamiento de la caja */
+    display: flex;
+    align-items: center;
+    justify-content: center;  /* cambiar el alineamiento de la caja */
+    color: rgb(24, 23, 23);  /* cambiar el color de la caja */
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.caja1 { /*color de cada caja*/
+    background-color:#3da760;
+}
+
+.caja2 {
+    background-color: #3da760;
+}
+
+.caja3 { 
+    background-color: #3da760;
+}
+
+/* Pie de página */
+.pie {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    text-align: center;
+    font-size: 18px;
+    padding: 15px;
+}
